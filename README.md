@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hex (udpcat)
+# shy (shyuiv)
 
 </div>
 
@@ -17,7 +17,7 @@
       </ul>
     </td>
     <td style="vertical-align: middle;">
-      <img src="https://i.imgur.com/q7g0WMg.jpeg" width="100"/>
+      <img src="https://media.discordapp.net/attachments/1416902353394733236/1417277365222113391/1412530608088940615.png?ex=68c9e5e7&is=68c89467&hm=4b30ed0e74370668c013db1fb6725b472657366ec0d3372c8493c2216ea14749&=&format=webp&quality=lossless&width=360&height=360" width="100"/>
     </td>
   </tr>
 </table>
